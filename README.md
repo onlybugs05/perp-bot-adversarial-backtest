@@ -24,10 +24,14 @@ Most trading-bot repositories show equity curves going up and to the right. This
 2. **Adverse selection hits resting limit walls.** Walls fill preferentially when they're about to break.
 3. **Separate execution plumbing from alpha.** The strategy died, so we killed it — while keeping the async Rust WebSocket execution engine, dual-floor fee-aware risk guard, and `audit.py` harness.
 
-## Full Source-Available Kits
+## Full Source-Available Kits & Write-Up
 
-This repository only publishes the honest backtest report. If you want the **clean, secret-free Rust execution engine, Node.js live dashboard, and `audit.py` adversarial backtest harness** (plus Lighter zero-fee MM and Solana Mobile RWA kits), they are available at:
+This repository only publishes the honest backtest report. If you want the **clean, secret-free Rust execution engine, Node.js live dashboard, and `audit.py` adversarial backtest harness**, see:
 
-- **[kits.onlybugs05.xyz](https://kits.onlybugs05.xyz/)**
+- **[Full Post-Mortem on onlybugs05.xyz](https://onlybugs05.xyz/posts/adversarial-backtest-rust-perp-bot/)**
+- **[Hypernova Rust Execution Kit (`$59`)](https://kits.onlybugs05.xyz/hypernova-rust-execution-kit/)** — `26/26 cargo test` passing, WebSocket streaming, dual-floor risk guard, dashboard & `audit.py`
+- **[Lighter Zero-Fee Bot Kit (`$39`)](https://kits.onlybugs05.xyz/lighter-zero-fee-bot-kit/)** — Python `lighter-sdk` + Hyperliquid WS feeds (`5/5 pytest`)
+- **[All-Access Bundle (`$99`, save `$87`)](https://kits.onlybugs05.xyz/all-access-bundle/)** — all 5 verified kits incl. SolTerm Rust Solana TUI & Catalyst-X bonus
+- Browse everything: **[kits.onlybugs05.xyz](https://kits.onlybugs05.xyz/)**
 
 *(No edge guarantees, no fake ROI curves — pure engineering starter kits with passing unit tests.)*
