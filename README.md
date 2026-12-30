@@ -31,6 +31,7 @@ This repository only publishes the honest backtest report (MIT). If you want the
 ![Hypernova adversarial backtest summary and 26/26 cargo test proof](https://kits.onlybugs05.xyz/proof/hypernova-backtest-proof.png)
 
 - **[Full Post-Mortem on onlybugs05.xyz](https://onlybugs05.xyz/posts/adversarial-backtest-rust-perp-bot/)**
+- **[Free Perp Slippage & Realized-R Calculator](https://onlybugs05.xyz/tools/perp-slippage-calculator/)** · **[Free Wilson Win-Rate CI Calculator](https://onlybugs05.xyz/tools/wilson-win-rate-calculator/)**
 - **[Free Sample Market Data (CSV / JSONL / Snappy Parquet)](https://github.com/onlybugs05/tickstream-sample-data)** — `1,965` live BTC/ETH/HYPE rows + `analyze.py`
 - **[tickstream Recorder (`$59`, MIT)](https://kits.onlybugs05.xyz/tickstream-rust-recorder/)** — pure-Rust Hyperliquid + Binance USD-M Futures WebSocket → CSV/JSONL/Snappy Parquet (`9/9 cargo test`)
 - **[Hypernova Rust Execution Kit (`$59`)](https://kits.onlybugs05.xyz/hypernova-rust-execution-kit/)** — `26/26 cargo test` passing, WebSocket streaming, dual-floor risk guard, Node.js dashboard & `audit.py`
